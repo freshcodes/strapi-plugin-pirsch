@@ -54,7 +54,8 @@
     "lint:fix": "eslint . --fix",
     "format": "prettier --write --ignore-unknown .",
     "prepare": "husky",
-    "prepublishOnly": "npm run build"
+    "prepublishOnly": "npm run build",
+    "generate-test-app": "npx create-strapi@latest --ts --use-npm --install --no-git-init --example --skip-cloud --skip-db test-app"
   },
   "dependencies": {
     "@strapi/design-system": "^2.0.0-rc.29",
