@@ -7,7 +7,7 @@ A Strapi v5 plugin that provides an embedded Pirsch analytics dashboard within t
 ## Installation
 
 ```bash
-npm install strapi-plugin-pirsch
+npm install @fresh.codes/strapi-plugin-pirsch
 ```
 
 ## Configuration
