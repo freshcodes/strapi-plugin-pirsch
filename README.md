@@ -68,7 +68,7 @@ By default, only Super Admins have access. You can grant permissions to other ro
 
 ## License
 
-[ISC License](LICENSE)
+[MIT License](LICENSE)
 
 Made by [Fresh Codes](https://fresh.codes).
 

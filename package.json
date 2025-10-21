@@ -1,7 +1,7 @@
 {
   "name": "@fresh.codes/strapi-plugin-pirsch",
   "description": "A Strapi plugin to display an embedded Pirsch dashboard.",
-  "license": "ISC",
+  "license": "MIT",
   "author": "Fresh Codes <hello@fresh.codes>",
   "repository": {
     "type": "git",
