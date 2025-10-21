@@ -1,13 +1,5 @@
-import type { Core } from '@strapi/strapi'
+// import type { Core } from '@strapi/strapi'
 
-const controller = ({ strapi }: { strapi: Core.Strapi }) => ({
-  index(ctx) {
-    ctx.body = strapi
-      .plugin('pirsch')
-      // the name of the service file & the method.
-      .service('service')
-      .getWelcomeMessage()
-  },
-})
+const controller = (/* { strapi }: { strapi: Core.Strapi } */) => ({})
 
 export default controller
